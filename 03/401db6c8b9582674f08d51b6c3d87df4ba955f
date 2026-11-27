@@ -1,0 +1,27 @@
+packages/core/errors/messages.ts
+  s_e05f6172fd7470::t_4ea6d9fe979b4b 157,159
+packages/core/test/injector/injector.spec.ts
+  s_e05f6172fd7470::t_cf0f5e4616553a 369-387
+packages/core/test/injector/module-ref.spec.ts
+  s_e05f6172fd7470::t_6c87242ac9e20a 10,523-526
+  s_e05f6172fd7470::t_b706bd6823bdc4 1,9,517-522,527-560
+  s_e05f6172fd7470::t_8e1989c4679bed 561
+packages/core/injector/injector.ts
+  s_e05f6172fd7470::t_2d03f131e6beb1 127-133,137,2073-2076
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "03401db6c8b9582674f08d51b6c3d87df4ba955f",
+  "prompts": {},
+  "sessions": {
+    "s_e05f6172fd7470": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b9891698-0fb0-41a5-a401-e0e3064248b4",
+        "model": "claude-opus-5"
+      },
+      "human_author": "Micael Levi Lima Cavalcante <micalevisk@gmail.com>"
+    }
+  }
+}
